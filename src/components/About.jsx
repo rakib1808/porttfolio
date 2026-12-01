@@ -52,9 +52,8 @@ const About = () => {
                         })}
                     </div>
 
-                    <FillButton href='#contact' data-aos="fade-up" data-aos-delay="100">
+                    <FillButton data-aos="fade-up" data-aos-delay="100" href='#contact' icon={<ArrowRight size={18} />}>
                         Let's Talk
-                        <ArrowRight size={18} />
                     </FillButton>
                 </div>
 

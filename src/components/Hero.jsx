@@ -71,15 +71,11 @@ const Hero = () => {
 
                         <div className='flex flex-col sm:flex-row gap-4 w-full sm:w-auto'>
 
-                            <FillButton href={cv} download='Rakib-Hasan-Resume.pdf' className='w-full sm:w-auto'                         data-aos="fade-right"
-                        data-aos-delay="100" >
-                                <DownloadIcon size={18} />
+                            <FillButton href={cv} download='Rakib-Hasan-Resume.pdf' icon={<DownloadIcon size={18} />} className='w-full sm:w-auto' data-aos="fade-right" data-aos-delay="100">
                                 Download CV
                             </FillButton>
 
-                            <FillButton href='#contact' className='w-full sm:w-auto'                         data-aos="fade-left"
-                        data-aos-delay="100" >
-                                <Mail size={18} />
+                            <FillButton href='#contact' icon={<Mail size={18} />} className='w-full sm:w-auto' data-aos="fade-left" data-aos-delay="100">
                                 Hire Me
                             </FillButton>
                         </div>

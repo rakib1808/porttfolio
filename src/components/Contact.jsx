@@ -202,10 +202,16 @@ const Contact = () => {
             </div>
 
             <div data-aos='fade-up' data-aos-delay='300'>
-              <FillButton type='submit' disabled={status === 'sending'} className='rounded-xl px-6 py-2.5'>
-                <Send size={18} />
-                {status === 'sending' ? 'Sending...' : 'Send Message'}
-              </FillButton>
+
+
+<FillButton
+    type='submit'
+    disabled={status === 'sending'}
+    icon={<Send size={18} />}
+    className='rounded-xl px-6 py-2.5'
+>
+    {status === 'sending' ? 'Sending...' : 'Send Message'}
+</FillButton>
 
 
               {status === 'error' && (
