@@ -1,3 +1,4 @@
+import FillButton from './FillButton'
 import React, { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Send, CheckCircle2, AlertCircle, X } from 'lucide-react'
@@ -201,27 +202,10 @@ const Contact = () => {
             </div>
 
             <div data-aos='fade-up' data-aos-delay='300'>
-              <button
-                type="submit"
-                disabled={status === "sending"}
-                className="group relative overflow-hidden inline-flex items-center justify-center px-6 py-2.5 rounded-xl border-2 border-red-600 text-white hover:text-gray-800 dark:hover:text-white font-semibold hover:shadow-[0_0_30px_rgba(220,38,38,0.6)] transition-all duration-300 disabled:opacity-60 disabled:cursor-not-allowed cursor-pointer"
-              >
-
-                <span className="pointer-events-none absolute inset-x-0 bottom-0 h-[82%] bg-red-700 translate-y-0 transition-transform duration-1000 ease-out group-hover:translate-y-[130%] group-disabled:translate-y-0">
-                  <svg
-                    className="animate-water-wave absolute -top-3 left-0 w-[200%] h-5 text-red-700 fill-current"
-                    viewBox="0 0 1200 120"
-                    preserveAspectRatio="none"
-                  >
-                    <path d="M0,60 C150,0 350,120 600,60 C850,0 1050,120 1200,60 L1200,120 L0,120 Z" />
-                  </svg>
-                </span>
-
-                <span className="relative z-10 inline-flex items-center gap-2 transition-colors duration-300">
-                  <Send size={18} />
-                  {status === "sending" ? "Sending..." : "Send Message"}
-                </span>
-              </button>
+              <FillButton type='submit' disabled={status === 'sending'} className='rounded-xl px-6 py-2.5'>
+                <Send size={18} />
+                {status === 'sending' ? 'Sending...' : 'Send Message'}
+              </FillButton>
 
 
               {status === 'error' && (
