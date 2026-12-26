@@ -12,8 +12,9 @@ A modern, fully responsive personal portfolio website with a red theme, dark/lig
 2. **About**: who I am and what I do
 3. **Skills**: animated circular progress for each technology
 4. **Certificates**: courses and trainings with links
-5. **Contact**: validated form that delivers messages to my inbox
-6. **Footer**: name, social links and credits
+5. **Projects**: 10 Complete Projects
+6. **Contact**: validated form that delivers messages to my inbox
+7. **Footer**: name, social links and credits
 
 ---
 
