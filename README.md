@@ -50,6 +50,7 @@ A modern, fully responsive personal portfolio website with a red theme, dark/lig
 
 ---
 ### ⚛️ Frameworks & Libraries
+---
 | Tool | Purpose |
 |---|---|
 | [React](https://react.dev) | UI library |
@@ -62,6 +63,7 @@ A modern, fully responsive personal portfolio website with a red theme, dark/lig
 
 ---
 ### ☁️ Services
+--
 | Service | Purpose |
 |---|---|
 | [Web3Forms](https://web3forms.com) | Sends contact form messages to my email |
