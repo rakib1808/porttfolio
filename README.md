@@ -3,8 +3,10 @@
 A modern, fully responsive personal portfolio website with a red theme, dark/light mode, smooth scroll animations and a working contact form.
 
 🔗 **Live Demo:** [https://rakibhasan/porttfolio](https://rakib1808.github.io/porttfolio/)
+
 ---
-## 📸![Portfolio Preview](./screenshots/home.JPG)
+## 📸
+![Portfolio Preview](./screenshots/home.JPG)
 
 ## 📌 Sections
 
@@ -158,7 +160,6 @@ Then build and publish the `dist` folder (for example with GitHub Actions). GitH
 
 ## 🔮 Upcoming
 
-- [ ] Projects section
 - [ ] Blog section
 
 ---
