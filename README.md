@@ -48,7 +48,7 @@ A modern, fully responsive personal portfolio website with a red theme, dark/lig
 - HTML5
 - CSS3
 
-### Frameworks & Libraries
+### ⚛️ Frameworks & Libraries
 | Tool | Purpose |
 |---|---|
 | [React](https://react.dev) | UI library |
