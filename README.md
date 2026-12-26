@@ -48,6 +48,7 @@ A modern, fully responsive personal portfolio website with a red theme, dark/lig
 - HTML5
 - CSS3
 
+---
 ### ⚛️ Frameworks & Libraries
 | Tool | Purpose |
 |---|---|
@@ -59,13 +60,15 @@ A modern, fully responsive personal portfolio website with a red theme, dark/lig
 | [Lucide React](https://lucide.dev) | Icons |
 | [React Icons](https://react-icons.github.io/react-icons/) | Social and navbar icons |
 
-### Services
+---
+### ☁️ Services
 | Service | Purpose |
 |---|---|
 | [Web3Forms](https://web3forms.com) | Sends contact form messages to my email |
 | GitHub Pages | Hosting and deployment |
 
-### Dev Tools
+---
+### ⚙️ Dev Tools
 - VS Code
 - Git & GitHub
 - Tailwind CSS IntelliSense
