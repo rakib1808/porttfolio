@@ -63,7 +63,7 @@ A modern, fully responsive personal portfolio website with a red theme, dark/lig
 
 ---
 ### ☁️ Services
---
+---
 | Service | Purpose |
 |---|---|
 | [Web3Forms](https://web3forms.com) | Sends contact form messages to my email |
@@ -71,6 +71,7 @@ A modern, fully responsive personal portfolio website with a red theme, dark/lig
 
 ---
 ### ⚙️ Dev Tools
+---
 - VS Code
 - Git & GitHub
 - Tailwind CSS IntelliSense
