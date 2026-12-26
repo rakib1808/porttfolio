@@ -6,6 +6,19 @@ A modern, fully responsive personal portfolio website with a red theme, dark/lig
 
 ![Portfolio Preview](./screenshots/home.JPG)
 
+## 📸 Screenshots
+
+| Home | About |
+|---|---|
+| ![Home](./screenshots/home.png) | ![About](./screenshots/about.png) |
+
+| Skills | Contact |
+|---|---|
+| ![Skills](./screenshots/skills.png) | ![Contact](./screenshots/contact.png) |
+
+### 📱 Mobile
+<img src="./screenshots/mobile.png" width="250" alt="Mobile view" />
+
 ---
 
 ## 📌 Sections
