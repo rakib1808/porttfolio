@@ -2,7 +2,6 @@ import React from 'react'
 
 const FILL_DELAY = 150
 
-
 const Letter = ({ char, index }) => {
     const fromTop = index % 2 === 0 //1st word even 2nd word odd.
     const delay = { transitionDelay: `${FILL_DELAY + index * 35}ms` }
